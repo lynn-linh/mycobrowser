@@ -17,7 +17,7 @@ Information at UC Berkeley.
 | **Hand-classified sample**: ground truth | [`data/hand_labels.xlsx`](data/hand_labels.xlsx) (the working file) and [`data/hand_labels.csv`](data/hand_labels.csv) (the same labels as CSV). Facets: photo purpose, habitat/setting, edibility, life stage, art v science, species. |
 | **Faceted browser code** | [`browser/`](browser/): see *Run the browser* below |
 | **Classification / clustering code + output** | Notebook: [`notebooks/info202_final_clustering_dense_retrieval.ipynb`](notebooks/info202_final_clustering_dense_retrieval.ipynb) (the code; saved without outputs), with the [PDF export that includes the outputs](notebooks/info202_final_clustering_dense_retrieval%20-%20Colab.pdf). Output: [`browser/visual_clusters.tsv`](browser/visual_clusters.tsv) (each photo's k-means cluster, k=8), [`outputs/kmeans_cluster_summary.csv`](outputs/kmeans_cluster_summary.csv) (each cluster compared with the hand-built facets), [`outputs/siglip2_all_325.npy`](outputs/siglip2_all_325.npy) (SigLIP2 image embeddings), and [`outputs/figures/`](outputs/figures/) (Ward dendrogram and other figures). |
-| **Supervised classifier** | [`notebooks/hw3_classification.ipynb`](notebooks/hw3_classification.ipynb) is the HW3 notebook, saved with its outputs: a logistic regression on SigLIP2 image embeddings that predicts photo purpose from the hand-labeled sample (72.5% cross-validated accuracy against a 52% majority baseline), with its confusion matrix and error analysis. It reads its data from Google Drive, so it is here to read rather than to rerun. |
+| **Supervised classifier** | [`notebooks/hw3_classification.ipynb`](notebooks/hw3_classification.ipynb) is the HW3 notebook, saved with its outputs: a logistic regression on SigLIP2 image embeddings that predicts photo purpose from the hand-labeled sample (72.5% cross-validated accuracy against a 52% majority baseline), with its confusion matrix and error analysis. It reads its data from Google Drive, so it is here to read rather than to rerun. The [Drive folder](https://drive.google.com/drive/folders/1ehft_UnKuPUW3vp_gUKzCw0gS5lkeqlt?usp=drive_link) is available on request. |
 | **Retrieval system code** | BM25, dense (SigLIP2) and hybrid (RRF) are in the notebook (Part C) and in [`browser/app.py`](browser/app.py). [`browser/build_retrieval.py`](browser/build_retrieval.py) precomputes the dense scores the app uses. |
 | **Query set** | [`retrieval/queries.tsv`](retrieval/queries.tsv) (18 queries) |
 | **Relevance judgments** | [`retrieval/qrels.csv`](retrieval/qrels.csv) (386 judgments, columns `qid, query, photo_id, image, relevant, criterion`) |
@@ -62,7 +62,7 @@ photos by k-means on their image embeddings.
   repository, reads `images/`, `browser/browser.tsv`, `data/captions_final.tsv` and
   `retrieval/queries.tsv`, and starts from the saved judgments in `retrieval/qrels.csv`,
   so no uploads are needed. A GPU runtime is faster, but a CPU runtime works too. The
-  original Google Drive input folder is available on request; set `USE_DRIVE = True` in
+  original [Google Drive input folder](https://drive.google.com/drive/folders/1ehft_UnKuPUW3vp_gUKzCw0gS5lkeqlt?usp=drive_link) is available on request (use "Request access" on that page); set `USE_DRIVE = True` in
   the setup cell to use it.
 
 ## Repository layout
