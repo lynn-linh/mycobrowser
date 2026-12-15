@@ -7,7 +7,6 @@ Information at UC Berkeley.
 - **Live app:** https://mycobrowser.streamlit.app/
 - **Repository:** https://github.com/lynn-linh/mycobrowser
 - **Notebook in Colab:** [open it](https://colab.research.google.com/github/lynn-linh/mycobrowser/blob/main/notebooks/info202_final_clustering_dense_retrieval.ipynb)
-- **Report:** [`report/WRITE-UP_FINAL.docx`](report/WRITE-UP_FINAL.docx)
 
 ## Submission contents
 
@@ -22,7 +21,6 @@ Information at UC Berkeley.
 | **Query set** | [`retrieval/queries.tsv`](retrieval/queries.tsv) (18 queries) |
 | **Relevance judgments** | [`retrieval/qrels.csv`](retrieval/qrels.csv) (386 judgments, columns `qid, query, photo_id, image, relevant, criterion`) |
 | **Evaluation results** | [`retrieval/retrieval_overall.csv`](retrieval/retrieval_overall.csv) and [`retrieval/retrieval_per_query.csv`](retrieval/retrieval_per_query.csv) |
-| **Written report** | [`report/`](report/) |
 
 ### Retrieval results (all 18 queries)
 
@@ -74,5 +72,4 @@ data/        photo metadata, captions, hand labels (ground truth)
 notebooks/   clustering + retrieval notebook (with PDF export), HW3 classifier notebook
 outputs/     cluster summary, image embeddings, figures
 retrieval/   queries, relevance judgments, evaluation results
-report/      final write-up
 ```
