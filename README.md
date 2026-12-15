@@ -1,7 +1,7 @@
 # MycoBrowser
 
 A faceted browser with integrated search over 325 mushroom photos, built in Streamlit
-for INFO 202 (Information Organization & Retrieval).
+for INFO 202 (Information Organization & Retrieval) at the School of Information at UC Berkeley.
 
 ## Run locally
 
