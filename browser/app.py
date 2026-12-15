@@ -22,6 +22,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 import altair as alt
+import numpy as np
 import pandas as pd
 import streamlit as st
 from PIL import Image, ImageOps
@@ -33,6 +34,40 @@ IMG_DIR = HERE.parent / "images"
 LOGO = HERE / "assets" / "logo.png"
 FONT_DIR = HERE / "assets" / "fonts"  # IBM Plex Mono (SIL Open Font License)
 FAVICON = HERE / "assets" / "favicon.png"  # brown mushroom on cream, for the browser tab
+# Written by build_retrieval.py (SigLIP2 image embeddings, as in the final notebook):
+DENSE_TSV = HERE / "dense_scores.tsv"          # cosine similarity of each photo to each example query
+QUERIES_TSV = HERE / "queries.tsv"             # the example queries (qid, query, type)
+CLUSTERS_TSV = HERE / "visual_clusters.tsv"    # each photo's k-means (k=8) cluster
+
+# Names for the k-means clusters, from the concepts and facet values each one
+# is richest in (kmeans_cluster_summary.csv). Cluster numbers without a name
+# show as "Cluster N".
+CLUSTER_NAMES = {
+    "0": "Cut and cooked, on the counter",
+    "1": "Weathered and decaying",
+    "2": "Shelf, cup and jelly fungi",
+    "3": "Single caps in forest litter",
+    "4": "Brackets on trees",
+    "5": "Young buttons in hand",
+    "6": "Held up for a closer look",
+    "7": "In lawns and city plantings",
+}
+
+# Search methods. Keyword search works on anything typed. Visual (dense) and
+# hybrid search need the query's SigLIP2 text embedding, which the web app
+# can't compute (no torch), so they run only on the precomputed example
+# queries; anything else falls back to keyword search.
+KEYWORD, VISUAL, HYBRID = "Keyword", "Visual", "Hybrid"
+METHODS = [KEYWORD, VISUAL, HYBRID]
+METHOD_HELP = {
+    KEYWORD: "BM25 over the BLIP captions (and my notes and species IDs, if switched on).",
+    VISUAL: "Dense retrieval: SigLIP2 compares the query's text embedding with each photo's image "
+            "embedding. It never sees a caption, note or label.",
+    HYBRID: "Reciprocal rank fusion (k = 60) of the keyword and visual rankings.",
+}
+SCORE_LABEL = {KEYWORD: "BM25 score", VISUAL: "Visual similarity", HYBRID: "Hybrid (RRF) score"}
+DENSE_DEPTH = 50     # visual and hybrid search return this many photos
+QUERY_TYPES = [("visual", "Visual"), ("facet", "Facet-like"), ("known-item", "Known item")]
 
 # Facets whose values have a natural order; all others are listed by count.
 VALUE_ORDER = {
@@ -47,7 +82,9 @@ VALUE_ORDER = {
 # Facet names as shown in the app (browser.tsv keeps the original column names).
 FACET_LABELS = {"Photo purpose": "Photographic purpose", "Artistic v scientific": "For art or science"}
 # Small note shown at the top of a facet's filter menu.
-FACET_NOTES = {"Photographic purpose": "202 assignment labeling (HW 2–4)"}
+FACET_NOTES = {"Photographic purpose": "202 assignment labeling (HW 2–4)",
+               "Visual cluster": "k-means (k = 8) on SigLIP2 image embeddings, no labels used; "
+                                 "the names are mine"}
 # Facets that don't get a filter menu (they still appear in details / Overview).
 FILTER_HIDE = {"Source", "Photographic purpose"}
 # Overview of results: charts left out, and the chart order (others follow).
@@ -343,6 +380,11 @@ def load(version):
         cols = list(df.columns)
         at = cols.index("facet: Year") + 1 if "facet: Year" in cols else len(cols)
         df.insert(at, "facet: Season", df["date"].map(season_of))
+    # Visual cluster comes from the image embeddings, not the hand labels.
+    if CLUSTERS_TSV.exists() and "facet: Visual cluster" not in df.columns:
+        cl = pd.read_csv(CLUSTERS_TSV, sep="\t", dtype=str)
+        names = {img: CLUSTER_NAMES.get(c, f"Cluster {c}") for img, c in zip(cl.image, cl.cluster)}
+        df["facet: Visual cluster"] = df.image.map(names).fillna("")
     facets = [c[len("facet: "):] for c in df.columns if c.startswith("facet: ")]
     vals = pd.DataFrame({
         f: df[f"facet: {f}"].map(lambda s: [v.strip() for v in s.split("|") if v.strip()])
@@ -428,8 +470,25 @@ def full(name):
     return buf.getvalue()
 
 
-df, FACETS, VALS, HIERARCHY = load(
-    (TSV.stat().st_mtime, HIER.stat().st_mtime if HIER.exists() else 0))
+def _mtime(p):
+    return p.stat().st_mtime if p.exists() else 0
+
+
+@st.cache_data
+def load_dense(version):
+    """Example queries and each photo's similarity to them (empty if not built)."""
+    if not (DENSE_TSV.exists() and QUERIES_TSV.exists()):
+        return pd.DataFrame(columns=["qid", "query", "type"]), pd.DataFrame()
+    queries = pd.read_csv(QUERIES_TSV, sep="\t", dtype=str).fillna("")
+    sims = pd.read_csv(DENSE_TSV, sep="\t").set_index("image")
+    return queries, sims
+
+
+df, FACETS, VALS, HIERARCHY = load((_mtime(TSV), _mtime(HIER), _mtime(CLUSTERS_TSV)))
+QUERIES, DENSE = load_dense((_mtime(DENSE_TSV), _mtime(QUERIES_TSV)))
+# typed query (normalized like the tokenizer) -> qid, so "Shaggy Mane " matches
+QUERY_IDS = {" ".join(tokenize(q)): qid for qid, q in zip(QUERIES.qid, QUERIES["query"])
+             if qid in DENSE.columns}
 ALL_VALUES = {f: sorted({v for L in VALS[f] for v in L}) for f in FACETS}
 
 
@@ -558,6 +617,11 @@ def clear_query():
     on_search()
 
 
+def set_query(q):
+    st.session_state.q = q
+    on_search()
+
+
 def go(delta):
     st.session_state.page += delta
 
@@ -567,8 +631,46 @@ query = st.session_state.get("q", "")
 use_notes = st.session_state.get("use_notes", True)
 species_text = df["species"] if "species" in df.columns else ""
 texts = (df.caption + " " + df.notes + " " + species_text) if use_notes else df.caption
-scores = bm25(query, list(texts)) if tokenize(query) else pd.Series([0.0] * len(df))
-search_mask = scores > 0 if tokenize(query) else pd.Series(True, index=df.index)
+has_query = bool(tokenize(query))
+chosen = st.session_state.get("method", KEYWORD)
+qid = QUERY_IDS.get(" ".join(tokenize(query))) if chosen != KEYWORD else None
+# Visual / hybrid on a query with no precomputed embedding: keyword search instead.
+fallback = has_query and chosen != KEYWORD and qid is None
+method = KEYWORD if fallback else chosen
+
+
+def rank_order(s):
+    """Positions in rank order, ties kept in collection order (as in the notebook)."""
+    return np.argsort(-np.asarray(s, dtype=float), kind="stable")
+
+
+def top_mask(s, depth=DENSE_DEPTH):
+    m = np.zeros(len(df), dtype=bool)
+    m[rank_order(s)[:depth]] = True
+    return pd.Series(m, index=df.index)
+
+
+if not has_query:
+    scores = pd.Series([0.0] * len(df))
+    search_mask = pd.Series(True, index=df.index)
+elif method == KEYWORD:
+    scores = bm25(query, list(texts))
+    search_mask = scores > 0
+else:
+    dense = DENSE[qid].reindex(df.image).fillna(-1.0).to_numpy()
+    if method == VISUAL:
+        scores = pd.Series(dense)
+    else:   # reciprocal rank fusion of the BM25 ranking (photos it found) and the full dense ranking
+        kw = bm25(query, list(texts)).to_numpy()
+        r_kw = rank_order(kw)
+        r_kw = r_kw[kw[r_kw] > 0]
+        fused = np.zeros(len(df))
+        for r in (r_kw, rank_order(dense)):
+            fused[r] += 1.0 / (60 + np.arange(1, len(r) + 1))
+        scores = pd.Series(fused)
+    search_mask = top_mask(scores)
+# Bold the query words in captions only when the words were what matched.
+hl_query = query if method != VISUAL else ""
 
 SEL = {f: selected(f) for f in FACETS}
 MASKS = {f: VALS[f].map(lambda L, s=SEL[f]: (not s) or any(v in s for v in L)) for f in FACETS}
@@ -805,7 +907,9 @@ def guide():
         f'in the ground</div></div>'
         f'{note_html}</div>'
         f'<div class="guide-tips"><b>Filter</b> with the menus above the search bar, and '
-        f'<b>search</b> to rank photos by their captions and my notes.</div>',
+        f'<b>search</b> to rank photos by their captions and my notes. Switch to '
+        f'<b>Visual</b> or <b>Hybrid</b> search to match example queries against the photos '
+        f'themselves (SigLIP2).</div>',
         unsafe_allow_html=True)
     with st.expander("Learn more"):
         st.markdown(
@@ -844,6 +948,11 @@ with st.container(width="content", key="controls"):
     with st.container(horizontal=True, gap="small", vertical_alignment="center", key="search_row"):
         st.text_input("Search", key="q", placeholder='Search, e.g. "mushroom on a log" or "oysters"',
                       label_visibility="collapsed", on_change=on_search, width="stretch")
+        if QUERY_IDS:   # only offer visual / hybrid once build_retrieval.py has run
+            st.session_state.setdefault("method", KEYWORD)
+            st.selectbox("Search method", METHODS, key="method", label_visibility="collapsed",
+                         format_func=lambda m: f"{m} search", width=175,
+                         help="\n\n".join(f"**{m}:** {h}" for m, h in METHOD_HELP.items()))
         # Default view: oldest photos first, 48 per page. The sort lives in
         # session_state["sort"] so on_search can switch it to Best match.
         st.session_state.setdefault("sort", DEFAULT_SORT)
@@ -851,8 +960,27 @@ with st.container(width="content", key="controls"):
                             key="sort", label_visibility="collapsed", width=160)
         per_page = st.selectbox("Per page", [24, 48, 96], index=1, label_visibility="collapsed",
                                 format_func=lambda n: f"{n} photos", width=128)
+if chosen != KEYWORD:
+    # Example queries: the 18 judged in the final notebook, grouped by type.
+    with st.container(key="examples"):
+        st.caption(f"{chosen} search runs on these example queries (the ones I judged for the "
+                   "write-up). Anything else is searched by keyword.")
+        for t, label in QUERY_TYPES:
+            rows = QUERIES[(QUERIES.type == t) & QUERIES.qid.isin(QUERY_IDS.values())]
+            if rows.empty:
+                continue
+            with st.container(horizontal=True, gap="small", vertical_alignment="center"):
+                st.markdown(f"**{label}**", width=100)
+                for r in rows.itertuples():
+                    st.button(r.query, key=f"ex_{r.qid}", on_click=set_query, args=(r.query,),
+                              type="primary" if r.qid == qid else "secondary")
+    if fallback:
+        st.caption(f':material/info: No visual embedding for "{query}", so it was searched by '
+                   "keyword. Pick an example above for visual or hybrid search.")
 st.toggle("Search my notes and species IDs too", key="use_notes", value=True,
-          help="Off = search only the BLIP captions (what HW4's BM25 indexed).")
+          disabled=method == VISUAL,
+          help="Off = search only the BLIP captions (what HW4's BM25 indexed). "
+               "Visual search ignores text; hybrid uses it for its keyword half.")
 
 # active-filter chips (click to remove)
 chips = [(f"{f}: {v}", vkey(f, v)) for f in FACETS for v in ALL_VALUES[f] if is_on(vkey(f, v))]
@@ -861,7 +989,8 @@ chips += [(f"{f}: {p} (all)", pkey(f, p)) for f in HIERARCHY for p in HIERARCHY[
 if chips or tokenize(query):
     items = []
     if tokenize(query):
-        items.append((f'✕ "{query}"', clear_query, (), "chip::q"))
+        tag = f" · {method.lower()}" if method != KEYWORD else ""
+        items.append((f'✕ "{query}"{tag}', clear_query, (), "chip::q"))
     items += [(f"✕ {label}", unset, (k,), f"chip::{k}") for label, k in chips]
     if HAS_HORIZONTAL:
         slots = [st.container(horizontal=True)] * len(items)
@@ -892,7 +1021,7 @@ else:   # Best match with no search typed: oldest first
     ids = by_date(ids)
 
 # go back to page 1 whenever the result set changes
-sig = (tuple(k for _, k in chips), query, use_notes, sort, per_page)
+sig = (tuple(k for _, k in chips), query, use_notes, method, sort, per_page)
 if st.session_state.get("sig") != sig:
     st.session_state.sig, st.session_state.page = sig, 0
 n_pages = max(1, math.ceil(len(ids) / per_page))
@@ -929,6 +1058,9 @@ DETAIL_TIPS = {
     "For art or science": "Captured for artistic purposes, or to document identifying features.",
     "BLIP caption": "Written automatically by the BLIP image-captioning model.",
     "Notes": "My own notes from labeling.",
+    "Visual cluster": "Grouped by k-means on SigLIP2 image embeddings, with no labels.",
+    "Visual similarity": "Cosine similarity between the query's SigLIP2 text embedding and this photo's image embedding.",
+    "Hybrid (RRF) score": "Sum of 1 / (60 + rank) over the keyword and visual rankings.",
 }
 
 
@@ -954,11 +1086,13 @@ def detail_body(i):
         field("Date", taken_html(r.date))
     for f in ["Life stage", "Habitat / setting", "Edibility", "For art or science"]:
         facet(f)
-    field("BLIP caption", f"<i>{highlight_html(r.caption, query)}</i>")
+    if "Visual cluster" in FACETS:
+        facet("Visual cluster")
+    field("BLIP caption", f"<i>{highlight_html(r.caption, hl_query)}</i>")
     if r.notes:
-        field("Notes", highlight_html(r.notes, query))
-    if tokenize(query):
-        field("BM25 score", f"{scores[i]:.2f}")
+        field("Notes", highlight_html(r.notes, hl_query))
+    if has_query:
+        field(SCORE_LABEL[method], f"{scores[i]:.4f}" if method == HYBRID else f"{scores[i]:.2f}")
     right.markdown(f'<div class="detail-body"><div class="detail-name">{name_html(r) or "Unidentified"}</div>'
                    f'<div class="detail-id">Photo ID: {html.escape(photo_id(r))}</div>'
                    f'<table class="detail-table">{"".join(rows)}</table></div>',
@@ -1021,7 +1155,7 @@ with browse:
                     f'{title_html}'
                     f'<div class="card-badges">{badges}</div>'
                     f'<div class="card-cap" title="{html.escape(r.caption)}">'
-                    f'{highlight_html(r.caption, query)}</div></div>',
+                    f'{highlight_html(r.caption, hl_query)}</div></div>',
                     unsafe_allow_html=True)
     if n_pages > 1:
         # Previous on the left, Next pushed to the right edge of the card grid
