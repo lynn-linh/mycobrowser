@@ -584,7 +584,7 @@ def facet_box(label, key, count, **kw):
     st.checkbox(label, value=is_on(key), key=wk, on_change=sync, args=(key, wk), **kw)
 
 
-DEFAULT_SORT = "Oldest first"
+DEFAULT_SORT = "In season now"
 
 
 def on_search():
@@ -953,7 +953,7 @@ with st.container(width="content", key="controls"):
             st.selectbox("Search method", METHODS, key="method", label_visibility="collapsed",
                          format_func=lambda m: f"{m} search", width=175,
                          help="\n\n".join(f"**{m}:** {h}" for m, h in METHOD_HELP.items()))
-        # Default view: oldest photos first, 48 per page. The sort lives in
+        # Default view: photos from the current season first, 48 per page. The sort lives in
         # session_state["sort"] so on_search can switch it to Best match.
         st.session_state.setdefault("sort", DEFAULT_SORT)
         sort = st.selectbox("Sort", ["Best match", "In season now", "Newest first", "Oldest first"],
