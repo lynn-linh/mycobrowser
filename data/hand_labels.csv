@@ -1,0 +1,326 @@
+photo_id,image_file,capture_datetime,capture_date,habitat/setting,edibility,life stage,art v science,photo purpose,notes,species
+F001,F001.jpg,2020-08-28 16:46:11,2020-08-28,urban,edible,young,art,placing the mushroom,shaggy mane,Coprinus comatus
+F002,F002.jpg,2020-09-24 16:18:33,2020-09-24,urban,toxic,young,art,placing the mushroom,earth ball,Scleroderma sp.
+F003,F003.jpg,2020-09-24 16:19:30,2020-09-24,urban,unknown,prime,science ,examining the specimen,mycena,Mycena sp.
+F004,F004.jpg,2020-09-24 16:19:33,2020-09-24,urban,unknown ,prime,art,examining the specimen,mycena ,Mycena sp.
+F005,F005.jpg,2020-09-25 15:14:59,2020-09-25,mixed evergreen forest ,medicinal ,prime,science ,placing the mushroom,ganoderma,Ganoderma oregonense
+F006,F006.jpg,2020-09-26 11:53:29,2020-09-26,urban,edible,prime,science ,placing the mushroom,Leccinum scabrum,Leccinum scabrum
+F007,F007.jpg,2020-09-27 13:21:20,2020-09-27,campus,edible,prime,science ,placing the mushroom,,Leccinum scabrum
+F008,F008.jpg,2020-09-27 13:35:36,2020-09-27,campus,toxic,mature,science ,examining the specimen,,Scleroderma sp.
+F009,F009.jpg,2020-10-16 21:31:26,2020-10-16,residential,inedible ,mature,science ,examining the specimen,birds nest ,Cyathus stercoreus
+F010,F010.jpg,2020-12-10 15:10:18,2020-12-10,urban,edible,young,science ,placing the mushroom,,Coprinus comatus
+F011,F011.jpg,2020-12-10 15:16:40,2020-12-10,urban,edible,prime,science ,examining the specimen,,Agaricus sp. 
+F012,F012.jpg,2020-12-12 15:28:39,2020-12-12,urban,edible,young,art,examining the specimen,salt loving agaricus,Agaricus bernardii 
+F013,F013.jpg,2020-12-14 12:29:22,2020-12-14,kitchen,inedible ,mature,science ,watching change over time,shaggy mane,Coprinus comatus
+F014,F014.jpg,2020-12-15 16:41:16,2020-12-15,residential,inedible ,young,art,examining the specimen,golden conecap,Conocybe aurea
+F015,F015.jpg,2020-12-23 15:18:59,2020-12-23,residential,inedible ,mature,science ,placing the mushroom,golden conecap,Conocybe aurea
+F016,F016.jpg,2021-02-09 14:01:37,2021-02-09,oak woodland,toxic,mature,science ,watching change over time,,Hypomyces microspermus on Xerocomellus
+F017,F017.jpg,2021-09-24 15:47:09,2021-09-24,urban,edible,mature,science ,placing the mushroom,,Laetiporus gilbertsonii
+F018,F018.jpg,2021-10-20 12:37:44,2021-10-20,chaparral,inedible ,mature,science ,placing the mushroom,,Letharia vulpina
+F019,F019.jpg,2021-12-11 15:44:06,2021-12-11,mixed evergreen forest ,inedible ,prime,science ,placing the mushroom,peziza,Peziza vesiculosa
+F020,F020.jpg,2021-12-24 14:50:18,2021-12-24,mixed evergreen forest ,inedible ,mature,science ,examining the specimen,liver bolete ,Suillellus amygdalinus
+F021,F021.jpg,2021-12-24 14:51:42,2021-12-24,mixed evergreen forest ,toxic,mature,science ,examining the specimen,liver bolete ,Suillellus amygdalinus
+F022,F022.jpg,2021-12-24 15:27:06,2021-12-24,oak woodland,toxic,prime,science ,examining the specimen,deathcap,Amanita phalloides
+F023,F023.jpg,2022-01-04 17:06:22,2022-01-04,urban,edible,prime,science ,watching change over time,blewit,Lepista nuda
+F024,F024.jpg,2022-01-09 11:49:29,2022-01-09,redwood forest,unknown,prime,science ,examining the specimen,,Pluteus sp. ?
+F025,F025.jpg,2022-01-09 12:06:18,2022-01-09,redwood forest,edible,prime,art,placing the mushroom,,Clavulinopsis laeticolor
+F026,F026.jpg,2022-01-09 13:25:08,2022-01-09,redwood forest,unknown,prime,science ,placing the mushroom,,Xylaria hypoxylon
+F027,F027.jpg,2022-11-04 11:03:18,2022-11-04,oak woodland,edible,mature,science ,examining the specimen,,Laetiporus gilbertsonii
+F028,F028.jpg,2022-12-11 08:47:03,2022-12-11,mixed evergreen forest ,edible,prime,science ,examining the specimen,fat jack,Suillus caerulescens
+F029,F029.jpg,2022-12-11 09:08:39,2022-12-11,mixed evergreen forest ,edible,mature,science ,examining the specimen,fat jack,Suillus caerulescens
+F030,F030.jpg,2022-12-11 10:52:56,2022-12-11,mixed evergreen forest ,unknown,prime,science ,placing the mushroom,,Clitocybe rivulosa ?
+F031,F031.jpg,2022-12-11 10:59:37,2022-12-11,mixed evergreen forest ,inedible ,prime,science ,examining the specimen,Cyanula,Cyanula sp.
+F032,F032.jpg,2023-03-03 11:57:42,2023-03-03,mixed evergreen forest ,inedible ,prime,science ,examining the specimen,,Mycena acicula
+F033,F033.jpg,2023-09-30 08:00:57,2023-09-30,mixed evergreen forest ,toxic,prime,science ,examining the specimen,sulfur tuft,Hypholoma fasciculare
+F034,F034.jpg,2023-09-30 08:01:08,2023-09-30,mixed evergreen forest ,toxic,prime,science ,examining the specimen,sulfur tuft,Hypholoma fasciculare
+F035,F035.jpg,2024-01-23 14:51:33,2024-01-23,urban,inedible ,mature,science ,watching change over time,,Coprinopsis atramentaria
+F036,F036.jpg,2024-02-10 13:12:48,2024-02-10,mixed evergreen forest ,inedible ,prime,art,placing the mushroom,,Plectania milleri
+F037,F037.jpg,2024-07-13 14:57:31,2024-07-13,urban,medicinal ,mature,science ,placing the mushroom,Singapore ,Ganoderma sp. ?
+F038,F038.jpg,2024-09-21 09:22:10,2024-09-21,oak woodland,edible,mature,science ,examining the specimen,chicken of the woods,Laetiporus gilbertsonii
+F039,F039.jpg,2025-11-14 11:46:30,2025-11-14,urban,edible,mature,science ,examining the specimen,chicken of the woods,Laetiporus gilbertsonii
+F040,F040.jpg,2025-12-30 12:44:46,2025-12-30,oak woodland,edible,mature,science ,placing the mushroom,amethyst laccaria ,Laccaria amethysteo-occidentalis
+F041,F041.jpg,2025-12-30 12:47:29,2025-12-30,oak woodland,edible,mature,science ,examining the specimen,amethyst laccaria ,Laccaria amethysteo-occidentalis
+F042,F042.jpg,2025-12-30 13:03:33,2025-12-30,oak woodland,edible,prime,art,examining the specimen,,Cantharellus californicus
+F043,F043.jpg,2026-01-15 09:20:30,2026-01-15,residential,inedible ,mature,art,placing the mushroom,earthstars ,Geastrum sp.
+F044,F044.jpg,2026-02-08 08:02:19,2026-02-08,redwood forest,edible,mature,science ,placing the mushroom,waxy caps,Hygrocybe laetissima
+F045,F045.jpg,2026-02-08 08:24:04,2026-02-08,redwood forest,inedible ,mature,science ,watching change over time,waxy caps,Hygrocybe laetissima
+F046,F046.jpg,2026-02-08 09:42:59,2026-02-08,redwood forest,inedible ,prime,science ,examining the specimen,,Cyanula sp.
+F047,F047.jpg,2026-08-16 14:36:00,2026-08-16,campus,inedible ,prime,science ,placing the mushroom,Stinkhorn,Clathrus archeri
+F048,F048.jpg,2020-09-16 19:16:51,2020-09-16,kitchen,edible,mature,science ,watching change over time,lobster mushroom,Hypomyces lactifluorum
+F049,F049.jpg,2020-09-22 11:14:14,2020-09-22,oak woodland,inedible ,mature,science ,placing the mushroom,yellow lichen on Quercus,
+F050,F050.jpg,2020-09-24 16:19:27,2020-09-24,urban,unknown,prime,art,examining the specimen,mycena,Mycena sp.
+F051,F051.jpg,2020-09-25 15:15:10,2020-09-25,mixed evergreen forest ,medicinal ,prime,science ,watching change over time,ganoderma,Ganoderma sp.
+F052,F052.jpg,2020-09-25 15:15:22,2020-09-25,mixed evergreen forest ,medicinal ,prime,art ,placing the mushroom,ganoderma,Ganoderma sp.
+F053,F053.jpg,2020-09-26 17:11:18,2020-09-26,residential,edible,prime,art,placing the mushroom,birch bolete,Leccinum scabrum
+F054,F054.jpg,2020-09-27 13:21:13,2020-09-27,campus,edible,prime,art,placing the mushroom,birch bolete,Leccinum scabrum
+F055,F055.jpg,2020-09-27 13:22:45,2020-09-27,campus,toxic,young,science ,examining the specimen,earth ball,Scleroderma sp.
+F056,F056.jpg,2020-09-27 13:35:31,2020-09-27,campus,toxic,mature,science ,examining the specimen,earth ball,Scleroderma sp.
+F057,F057.jpg,2020-09-27 14:28:11,2020-09-27,residential,edible,mature,science ,placing the mushroom,birch bolete,Leccinum scabrum
+F058,F058.jpg,2020-09-27 14:31:07,2020-09-27,urban,edible,mature,science ,placing the mushroom,xerocomellus,Xerocomellus sp.
+F059,F059.jpg,2020-09-27 14:31:37,2020-09-27,urban,toxic,young,science ,examining the specimen,Paxillus involutus,Paxillus involutus
+F060,F060.jpg,2020-10-01 10:43:37,2020-10-01,kitchen,edible,prime,art,examining the specimen,birch bolete,Leccinum scabrum
+F061,F061.jpg,2020-10-01 10:44:01,2020-10-01,kitchen,edible,prime,art,examining the specimen,birch bolete,Leccinum scabrum
+F063,F063.jpg,2020-10-16 08:43:56,2020-10-16,residential,inedible ,mature,science ,examining the specimen,birds nest ,Cyathus stercoreus
+F064,F064.jpg,2020-10-18 14:11:34,2020-10-18,residential,toxic,young,science ,examining the specimen,agaricus ,Agaricus sp. 
+F065,F065.jpg,2020-11-29 16:59:00,2020-11-29,residential,edible,prime,art ,examining the specimen,fat jack,Suillus caerulescens
+F066,F066.jpg,2020-12-05 14:26:45,2020-12-05,urban,hallucinogenic,mature,science ,placing the mushroom,psilocybe,Psilocybe alenii 
+F067,F067.jpg,2020-12-05 14:26:48,2020-12-05,urban,hallucinogenic,mature,science ,placing the mushroom,psilocybe,Psilocybe alenii 
+F068,F068.jpg,2020-12-05 14:29:05,2020-12-05,urban,hallucinogenic,mature,science ,examining the specimen,psilocybe,Psilocybe alenii 
+F069,F069.jpg,2020-12-10 15:07:16,2020-12-10,urban,edible,prime,science ,placing the mushroom,salt loving agaricus,Agaricus bernardii 
+F070,F070.jpg,2020-12-10 15:11:04,2020-12-10,urban,edible,young,art,examining the specimen,shaggy mane,Coprinus comatus
+F071,F071.jpg,2020-12-10 15:16:19,2020-12-10,urban,edible,prime,science ,examining the specimen,salt loving agaricus,Agaricus bernardii 
+F072,F072.jpg,2020-12-10 15:16:36,2020-12-10,urban,edible,prime,science ,watching change over time,no yellow reaction,Agaricus bernardii 
+F073,F073.jpg,2020-12-10 15:16:51,2020-12-10,urban,edible,prime,science ,examining the specimen,still no yellow reaction,Agaricus bernardii 
+F074,F074.jpg,2020-12-10 15:23:49,2020-12-10,urban,edible,prime,science ,watching change over time,shaggy mane,Coprinus comatus
+F075,F075.jpg,2020-12-12 09:41:04,2020-12-12,kitchen,edible,prime,art,examining the specimen,salt loving agaricus,Agaricus bernardii 
+F076,F076.jpg,2020-12-12 15:06:34,2020-12-12,urban,edible,prime,science ,placing the mushroom,shaggy mane,Coprinus comatus
+F077,F077.jpg,2020-12-12 15:07:39,2020-12-12,urban,edible,prime,science ,placing the mushroom,shaggy mane,Coprinus comatus
+F078,F078.jpg,2020-12-12 15:28:59,2020-12-12,urban,edible,prime,art,examining the specimen,salt loving agaricus,Agaricus bernardii 
+F079,F079.jpg,2020-12-12 15:29:56,2020-12-12,urban ,edible ,prime,art,placing the mushroom,salt loving agaricus,Agaricus bernardii 
+F080,F080.jpg,2020-12-12 15:30:00,2020-12-12,urban,edible,prime,art,examining the specimen,salt loving agaricus,Agaricus bernardii 
+F081,F081.jpg,2020-12-13 20:29:22,2020-12-13,kitchen,inedible ,mature,science ,watching change over time,shaggy mane,Coprinus comatus
+F082,F082.jpg,2020-12-14 12:15:30,2020-12-14,kitchen,edible,prime,science ,examining the specimen,shaggy mane,Coprinus comatus
+F083,F083.jpg,2020-12-14 12:29:30,2020-12-14,kitchen,inedible ,mature,science ,watching change over time,shaggy mane,Coprinus comatus
+F084,F084.jpg,2020-12-15 16:40:27,2020-12-15,residential,inedible ,prime,art,placing the mushroom,golden conecap,Conocybe aurea
+F085,F085.jpg,2020-12-17 14:34:04,2020-12-17,residential,inedible ,mature,science ,placing the mushroom,golden conecap,Conocybe aurea
+F086,F086.jpg,2020-12-23 15:20:18,2020-12-23,residential,inedible ,mature,art,placing the mushroom,honey mushroom ,Armillaria mellea
+F087,F087.jpg,2020-12-30 12:18:53,2020-12-30,urban,edible,mature,science ,watching change over time,honey mushroom ,Armillaria mellea
+F088,F088.jpg,2020-12-30 12:19:45,2020-12-30,urban,edible,mature,science ,examining the specimen,honey mushroom ,Armillaria mellea
+F089,F089.jpg,2020-12-30 12:20:17,2020-12-30,urban,edible,mature,science ,watching change over time,honey mushroom ,Armillaria mellea
+F090,F090.jpg,2020-12-31 14:47:40,2020-12-31,urban,edible,mature,science ,placing the mushroom,honey mushroom ,Armillaria mellea
+F091,F091.jpg,2020-12-31 14:47:48,2020-12-31,urban,edible,mature,science ,examining the specimen,honey mushroom ,Armillaria mellea
+F092,F092.jpg,2020-12-31 14:48:02,2020-12-31,urban,edible,mature,science ,examining the specimen,honey mushroom ,Armillaria mellea
+F093,F093.jpg,2021-01-08 10:45:25,2021-01-08,oak woodland,edible,mature,science ,placing the mushroom,xerocomellus,Xerocomellus sp.
+F094,F094.jpg,2021-01-08 10:49:40,2021-01-08,oak woodland,inedible ,mature,science ,watching change over time,bolete eater,Hypomyces microspermus on Xerocomellus
+F095,F095.jpg,2021-01-13 11:33:09,2021-01-13,urban,unknown,prime,science ,placing the mushroom,lepiota ,??
+F096,F096.jpg,2021-02-09 13:55:52,2021-02-09,oak woodland,inedible ,mature,science ,watching change over time,hypomyces,Hypomyces microspermus 
+F097,F097.jpg,2021-02-09 14:01:08,2021-02-09,oak woodland,inedible ,mature,science ,watching change over time,hypomyces,Hypomyces microspermus on Xerocomellus
+F098,F098.jpg,2021-02-09 14:01:25,2021-02-09,oak woodland,inedible ,mature,science ,watching change over time,hypomyces,Hypomyces microspermus on Xerocomellus
+F099,F099.jpg,2021-02-14 15:51:29,2021-02-14,oak woodland,inedible ,prime,art,examining the specimen,unknown,
+F100,F100.jpg,2021-10-20 12:37:52,2021-10-20,chaparral,toxic,mature,science ,placing the mushroom,wolf's lichen,Letharia vulpina
+F101,F101.jpg,2021-11-10 16:39:01,2021-11-10,urban,edible,young,art,examining the specimen,agaricus ,Agaricus bernardii 
+F102,F102.jpg,2021-12-11 15:28:26,2021-12-11,mixed evergreen forest ,toxic,mature,science ,examining the specimen,biolumenescent!,Omphalotus olivascens
+F103,F103.jpg,2021-12-11 15:44:03,2021-12-11,oak woodland,inedible ,prime,science ,placing the mushroom,peziza,Peziza vesiculosa
+F104,F104.jpg,2021-12-24 14:47:56,2021-12-24,oak woodland,inedible ,mature,science ,placing the mushroom,bleachy entoloma,Entoloma ferruginans
+F105,F105.jpg,2021-12-24 14:50:58,2021-12-24,oak woodland,inedible ,mature,science ,examining the specimen,liver bolete ,Suillellus amygdalinus
+F106,F106.jpg,2021-12-24 14:51:33,2021-12-24,oak woodland,inedible ,mature,science ,examining the specimen,liver bolete ,Suillellus amygdalinus
+F107,F107.jpg,2021-12-24 14:53:44,2021-12-24,oak woodland,inedible ,mature,science ,examining the specimen,liver bolete ,Suillellus amygdalinus
+F108,F108.jpg,2021-12-24 15:11:42,2021-12-24,oak woodland,toxic,prime,art,examining the specimen,lactarius,
+F109,F109.jpg,2021-12-24 15:12:22,2021-12-24,oak woodland,inedible ,mature,science ,placing the mushroom,earthstars ,Geastrum sp.
+F110,F110.jpg,2021-12-24 15:15:58,2021-12-24,oak woodland,toxic,mature,art,placing the mushroom,deathcaps ,Amanita phalloides
+F111,F111.jpg,2021-12-24 15:16:00,2021-12-24,oak woodland,toxic,mature,art,examining the specimen,deathcaps ,Amanita phalloides
+F112,F112.jpg,2021-12-24 15:26:24,2021-12-24,oak woodland,toxic,prime ,art,placing the mushroom,deathcaps ,Amanita phalloides
+F113,F113.jpg,2021-12-26 15:07:30,2021-12-26,oak woodland,inedible ,prime,science ,examining the specimen,candy cap look alike ,
+F114,F114.jpg,2021-12-26 15:22:28,2021-12-26,oak woodland,inedible ,prime,science ,examining the specimen,candy cap look alike ,
+F115,F115.jpg,2021-12-26 15:22:34,2021-12-26,oak woodland,inedible ,prime,science ,examining the specimen,candy cap look alike ,
+F116,F116.jpg,2021-12-26 15:28:21,2021-12-26,oak woodland,edible,mature,science ,placing the mushroom,oysters,Pleurotus ostreatus
+F117,F117.jpg,2021-12-26 15:28:24,2021-12-26,oak woodland,edible,mature,science ,placing the mushroom,oysters,Pleurotus ostreatus
+F118,F118.jpg,2021-12-26 15:28:34,2021-12-26,oak woodland,edible,mature,science ,examining the specimen,oysters,Pleurotus ostreatus
+F119,F119.jpg,2021-12-26 15:28:48,2021-12-26,oak woodland,edible,mature,science ,placing the mushroom,oysters,Pleurotus ostreatus
+F120,F120.jpg,2021-12-27 16:25:59,2021-12-27,urban,toxic,young,science ,examining the specimen,gymnopilus ,
+F121,F121.jpg,2021-12-27 16:36:53,2021-12-27,urban,unknown,prime,science ,examining the specimen,,Tricholoma fracticum
+F122,F122.jpg,2021-12-27 16:48:25,2021-12-27,oak woodland,toxic,mature,science ,examining the specimen,rubroboletus,Rubroboletus eastwoodiae
+F123,F123.jpg,2021-12-27 16:48:28,2021-12-27,oak woodland,toxic,mature,science ,placing the mushroom,rubroboletus,Rubroboletus eastwoodiae
+F124,F124.jpg,2021-12-27 16:53:23,2021-12-27,oak woodland,unknown,mature,science ,placing the mushroom,Russula unknown,
+F125,F125.jpg,2021-12-30 18:00:32,2021-12-30,kitchen,edible,prime,science ,examining the specimen,blewit,Lepista nuda
+F126,F126.jpg,2021-12-30 18:13:26,2021-12-30,kitchen,edible,young,art,examining the specimen,blewit,Lepista nuda
+F127,F127.jpg,2021-12-30 18:13:34,2021-12-30,kitchen,edible,prime ,art,examining the specimen,blewit,Lepista nuda
+F128,F128.jpg,2022-01-04 17:06:53,2022-01-04,urban,edible,prime,science ,placing the mushroom,blewit,Lepista nuda
+F129,F129.jpg,2022-01-04 17:07:46,2022-01-04,urban,edible,prime,science ,examining the specimen,agaricus ,
+F130,F130.jpg,2022-01-09 11:35:28,2022-01-09,redwood forest,inedible ,prime,science ,examining the specimen,Questionable stropharia,Stropharia ambigua
+F131,F131.jpg,2022-01-09 11:35:49,2022-01-09,redwood forest,inedible ,young,art,placing the mushroom,Questionable stropharia,Stropharia ambigua
+F132,F132.jpg,2022-01-09 12:08:20,2022-01-09,redwood forest,edible,prime,art,examining the specimen,"hygrocybe, reportedly edible",
+F133,F133.jpg,2022-01-09 12:17:27,2022-01-09,redwood forest,inedible ,mature,science ,placing the mushroom,slime mold ,
+F134,F134.jpg,2022-01-09 12:23:50,2022-01-09,redwood forest,edible,prime,science ,placing the mushroom,hygocybe ,
+F135,F135.jpg,2022-01-09 13:06:01,2022-01-09,redwood forest,unknown,prime,science ,placing the mushroom,clavaria ,Clavaria sp.
+F136,F136.jpg,2022-01-09 13:17:25,2022-01-09,redwood forest,unknown,prime,science ,examining the specimen,honey mushroom ,
+F137,F137.jpg,2022-01-09 13:24:24,2022-01-09,redwood forest,unknown,prime,art,examining the specimen,marasmiellus candidus,Marasmiellus candidus
+F138,F138.jpg,2022-01-09 13:24:30,2022-01-09,redwood forest,unknown,prime,science ,placing the mushroom,marasmiellus candidus,Marasmiellus candidus
+F139,F139.jpg,2022-01-09 13:25:12,2022-01-09,redwood forest,unknown,mature,science ,placing the mushroom,xylaria ,Xylaria hypoxylon
+F140,F140.jpg,2022-01-21 17:10:51,2022-01-21,urban,edible,young,science ,placing the mushroom,blewit,Lepista nuda
+F141,F141.jpg,2022-01-21 17:10:56,2022-01-21,urban,edible,young,science ,placing the mushroom,blewit,Lepista nuda
+F142,F142.jpg,2022-01-21 17:11:02,2022-01-21,urban,edible,young,art ,examining the specimen,blewit,Lepista nuda
+F143,F143.jpg,2022-01-21 17:11:15,2022-01-21,urban,edible,young,art ,examining the specimen,blewit,Lepista nuda
+F144,F144.jpg,2022-01-21 17:12:48,2022-01-21,urban,edible,young,art ,watching change over time,blewit,Lepista nuda
+F145,F145.jpg,2022-01-21 17:12:50,2022-01-21,urban,edible,young,science ,examining the specimen,blewit,Lepista nuda
+F146,F146.jpg,2022-03-19 11:07:33,2022-03-19,mixed evergreen forest,edible,prime,science ,examining the specimen,xerocomellus,Xerocomellus sp.
+F147,F147.jpg,2022-10-31 18:10:59,2022-10-31,urban,inedible ,young,science ,examining the specimen,yellow fieldcap,Bolbitius titubans 
+F148,F148.jpg,2022-11-04 11:00:14,2022-11-04,urban,edible,mature,science ,watching change over time,chicken of the woods,Laetiporus gilbertsonii
+F149,F149.jpg,2022-11-04 11:00:31,2022-11-04,urban,edible,mature,science ,placing the mushroom,chicken of the woods,Laetiporus gilbertsonii
+F150,F150.jpg,2022-11-04 11:02:59,2022-11-04,urban,edible,mature,science ,examining the specimen,chicken of the woods,Laetiporus gilbertsonii
+F151,F151.jpg,2022-11-05 18:18:51,2022-11-05,kitchen,edible,mature,science ,examining the specimen,chicken of the woods,Laetiporus gilbertsonii
+F152,F152.jpg,2022-12-11 08:37:52,2022-12-11,redwood forest,inedible ,prime,science ,examining the specimen,redwood rooter,Caulorhiza umbonata
+F153,F153.jpg,2022-12-11 08:39:45,2022-12-11,mixed evergreen forest,edible,young,science ,examining the specimen,fat jack,Suillus caerulescens
+F154,F154.jpg,2022-12-11 08:39:48,2022-12-11,mixed evergreen forest,edible,young,art,examining the specimen,fat jack,Suillus caerulescens
+F155,F155.jpg,2022-12-11 08:52:34,2022-12-11,redwood forest,inedible ,prime,science ,examining the specimen,redwood rooter,Caulorhiza umbonata
+F156,F156.jpg,2022-12-11 08:52:37,2022-12-11,redwood forest,inedible ,prime,science ,examining the specimen,redwood rooter,Caulorhiza umbonata
+F157,F157.jpg,2022-12-11 08:55:51,2022-12-11,redwood forest,inedible ,prime,science ,placing the mushroom,redwood rooter,Caulorhiza umbonata
+F158,F158.jpg,2022-12-11 08:59:23,2022-12-11,mixed evergreen forest,inedible ,mature,science ,examining the specimen,fat jack,Suillus caerulescens
+F159,F159.jpg,2022-12-11 08:59:28,2022-12-11,mixed evergreen forest,inedible ,mature,science ,examining the specimen,fat jack,Suillus caerulescens
+F160,F160.jpg,2022-12-11 09:01:09,2022-12-11,mixed evergreen forest,inedible ,prime,science ,examining the specimen,cyanula,Cyanula sp.
+F161,F161.jpg,2022-12-11 09:01:17,2022-12-11,mixed evergreen forest,inedible ,prime,science ,examining the specimen,cyanula,Cyanula sp.
+F162,F162.jpg,2022-12-11 09:06:30,2022-12-11,mixed evergreen forest,edible,mature,science ,watching change over time,Lactarius deliciosus,Lactarius deliciosus
+F163,F163.jpg,2022-12-11 09:07:12,2022-12-11,mixed evergreen forest,edible,mature,science ,examining the specimen,Lactarius deliciosus,Lactarius deliciosus
+F164,F164.jpg,2022-12-11 09:12:32,2022-12-11,mixed evergreen forest,edible,mature,art ,watching change over time,Lactarius deliciosus,Lactarius deliciosus
+F165,F165.jpg,2022-12-11 09:28:57,2022-12-11,mixed evergreen forest,edible,mature,art ,placing the mushroom,Lactarius deliciosus,Lactarius deliciosus
+F166,F166.jpg,2022-12-11 09:41:35,2022-12-11,mixed evergreen forest,toxic,young,science ,examining the specimen,deathcap ,Amanita phalloides
+F167,F167.jpg,2022-12-11 09:41:50,2022-12-11,mixed evergreen forest,toxic,young,science ,examining the specimen,deathcap ,Amanita phalloides
+F168,F168.jpg,2022-12-11 09:52:20,2022-12-11,mixed evergreen forest,edible,mature,science ,watching change over time,Lactarius deliciosus,Lactarius deliciosus
+F169,F169.jpg,2022-12-11 09:58:15,2022-12-11,mixed evergreen forest,edible,young,science ,examining the specimen,bolete ,
+F170,F170.jpg,2022-12-11 10:03:07,2022-12-11,mixed evergreen forest,unknown,mature,science ,examining the specimen,cortinarius maybe ,
+F171,F171.jpg,2022-12-11 10:12:32,2022-12-11,mixed evergreen forest,unknown,prime,science ,placing the mushroom,honey mushroom ?,
+F172,F172.jpg,2022-12-11 10:23:29,2022-12-11,mixed evergreen forest,unknown,prime,science ,placing the mushroom,grey purple,Hygrocybe sp.
+F173,F173.jpg,2022-12-11 10:32:58,2022-12-11,mixed evergreen forest,toxic,prime,science ,examining the specimen,gymnopilus ,
+F174,F174.jpg,2022-12-11 10:46:14,2022-12-11,mixed evergreen forest,edible,prime,science ,placing the mushroom,witch's butter ,Tremella mesenterica
+F175,F175.jpg,2022-12-11 10:47:01,2022-12-11,mixed evergreen forest,inedible ,mature,science ,examining the specimen,Russula ,
+F176,F176.jpg,2022-12-11 10:47:03,2022-12-11,mixed evergreen forest,inedible ,mature,art,examining the specimen,Russula ,
+F177,F177.jpg,2022-12-11 10:51:46,2022-12-11,mixed evergreen forest,edible,young,art,placing the mushroom,Gomphidius roseus,Gomphidius roseus
+F178,F178.jpg,2022-12-11 10:51:54,2022-12-11,mixed evergreen forest,edible,young,art,examining the specimen,Gomphidius roseus,Gomphidius roseus
+F179,F179.jpg,2022-12-11 10:52:37,2022-12-11,mixed evergreen forest,unknown,young,art,watching change over time,unk white mushroom cluster ,
+F180,F180.jpg,2022-12-11 11:05:25,2022-12-11,mixed evergreen forest,inedible ,mature,science ,examining the specimen,russula,
+F181,F181.jpg,2022-12-11 11:05:26,2022-12-11,mixed evergreen forest,inedible ,mature,science ,examining the specimen,russula,
+F182,F182.jpg,2022-12-11 11:06:08,2022-12-11,mixed evergreen forest,inedible ,mature,science ,examining the specimen,unk white mushroom ,
+F183,F183.jpg,2022-12-11 11:07:47,2022-12-11,redwood forest,edible,prime,art,placing the mushroom,entoloma medianox,Entoloma medianox
+F184,F184.jpg,2022-12-11 11:08:02,2022-12-11,redwood forest,edible,prime,art,watching change over time,entoloma medianox,Entoloma medianox
+F185,F185.jpg,2022-12-14 16:28:01,2022-12-14,urban,edible,mature,science ,watching change over time,blewit,Lepista nuda
+F186,F186.jpg,2022-12-14 16:28:16,2022-12-14,urban,edible,mature,science ,examining the specimen,agaricus ,Agaricus campestris
+F187,F187.jpg,2022-12-14 16:28:31,2022-12-14,urban,edible,mature,science ,watching change over time,blewit,Lepista nuda
+F188,F188.jpg,2022-12-14 16:36:20,2022-12-14,urban,edible,young,science ,examining the specimen,agaricus ,Agaricus campestris
+F189,F189.jpg,2022-12-14 16:44:43,2022-12-14,urban,edible,prime,science ,watching change over time,agaricus ,Agaricus campestris
+F190,F190.jpg,2022-12-14 16:49:15,2022-12-14,urban,inedible ,young,science ,placing the mushroom,yellow fieldcap,Bolbitius titubans 
+F191,F191.jpg,2022-12-23 14:27:58,2022-12-23,urban,unknown,prime,art,examining the specimen,kauai,
+F192,F192.jpg,2022-12-23 14:36:58,2022-12-23,urban,unknown,mature,art,examining the specimen,kauai,
+F193,F193.jpg,2022-12-23 14:37:06,2022-12-23,urban,unknown,mature,science ,placing the mushroom,kauai,
+F194,F194.jpg,2022-12-24 14:37:30,2022-12-24,urban,unknown,mature,science ,examining the specimen,kauai,
+F195,F195.jpg,2023-01-10 13:41:57,2023-01-10,urban,inedible ,mature,science ,watching change over time,agaricus ,
+F196,F196.jpg,2023-01-11 04:51:27,2023-01-11,kitchen,edible,mature,science ,watching change over time,agaricus ,
+F197,F197.jpg,2023-03-03 11:48:30,2023-03-03,urban,inedible ,prime,science ,examining the specimen,candy cap look alike ,
+F198,F198.jpg,2023-03-03 11:48:47,2023-03-03,urban,inedible ,prime,science ,examining the specimen,candy cap look alike ,
+F199,F199.jpg,2023-03-03 11:49:16,2023-03-03,urban,inedible ,mature ,science ,watching change over time,candy cap look alike ,
+F200,F200.jpg,2023-03-03 13:15:04,2023-03-03,urban,edible,prime,science ,placing the mushroom,verpa bohemica,Verpa bohemica
+F201,F201.jpg,2023-03-03 13:18:43,2023-03-03,urban,edible,prime,science ,examining the specimen,verpa bohemica,Verpa bohemica
+F202,F202.jpg,2023-03-12 17:52:03,2023-03-12,urban,edible,mature ,science ,placing the mushroom,agaricus ,
+F203,F203.jpg,2023-03-12 17:52:13,2023-03-12,urban,edible,mature ,science ,watching change over time,agaricus ,
+F204,F204.jpg,2023-03-12 17:57:44,2023-03-12,urban,edible,young,science ,examining the specimen,agaricus ,
+F205,F205.jpg,2023-03-12 17:57:51,2023-03-12,urban,edible,young,science ,watching change over time,agaricus ,
+F206,F206.jpg,2023-03-12 17:58:13,2023-03-12,urban,edible,mature ,science ,watching change over time,agaricus ,
+F207,F207.jpg,2023-04-09 10:08:30,2023-04-09,redwood forest,medicinal ,mature,science ,placing the mushroom,trametes ,Trametes versicolor 
+F208,F208.jpg,2023-04-09 10:10:25,2023-04-09,redwood forest,unknown,prime,science ,examining the specimen,yellow white mushroom ,
+F209,F209.jpg,2023-04-09 10:10:27,2023-04-09,redwood forest,unknown,prime,art ,examining the specimen,yellow white mushroom ,
+F210,F210.jpg,2023-09-30 07:49:22,2023-09-30,redwood forest,unknown,prime,science ,placing the mushroom,big trees,
+F211,F211.jpg,2023-09-30 07:49:30,2023-09-30,redwood forest,unknown,prime,science ,examining the specimen,big trees,
+F212,F212.jpg,2023-09-30 07:49:44,2023-09-30,redwood forest,unknown,prime,science ,examining the specimen,big trees,
+F213,F213.jpg,2023-09-30 07:50:29,2023-09-30,redwood forest,edible,mature,art,placing the mushroom,russula,
+F214,F214.jpg,2023-09-30 07:50:37,2023-09-30,redwood forest,edible,mature,art,examining the specimen,russula,
+F215,F215.jpg,2023-09-30 07:50:51,2023-09-30,redwood forest,edible,mature,science ,examining the specimen,russula,
+F216,F216.jpg,2023-09-30 07:50:54,2023-09-30,redwood forest,edible,mature,science ,examining the specimen,russula,
+F217,F217.jpg,2023-09-30 08:05:48,2023-09-30,redwood forest,toxic,mature,science ,watching change over time,sulfur tuft,Hypholoma fasciculare 
+F218,F218.jpg,2023-09-30 08:06:18,2023-09-30,redwood forest,toxic,mature,science ,placing the mushroom,sulfur tuft,Hypholoma fasciculare 
+F219,F219.jpg,2023-09-30 08:13:48,2023-09-30,redwood forest,toxic,mature,science ,examining the specimen,gymnopilus ,
+F220,F220.jpg,2023-09-30 08:13:51,2023-09-30,redwood forest,toxic,mature,science ,placing the mushroom,gymnopilus ,
+F221,F221.jpg,2023-09-30 12:21:16,2023-09-30,redwood forest,unknown,mature,science ,examining the specimen,russula unk,
+F222,F222.jpg,2023-09-30 13:01:11,2023-09-30,redwood forest,unknown,prime,science ,placing the mushroom,gymnopilus ? ,
+F223,F223.jpg,2023-09-30 13:01:19,2023-09-30,redwood forest,unknown,prime,science ,placing the mushroom,gymnopilus ? ,
+F224,F224.jpg,2023-11-18 13:43:03,2023-11-18,urban,inedible ,prime,science ,placing the mushroom,tricholoma,
+F225,F225.jpg,2023-11-18 13:43:24,2023-11-18,urban,inedible ,prime,science ,placing the mushroom,tricholoma,
+F226,F226.jpg,2023-11-18 13:44:19,2023-11-18,urban,inedible ,mature,science ,placing the mushroom,tricholoma,
+F227,F227.jpg,2023-12-25 10:13:18,2023-12-25,mixed evergreen forest,unknown,mature,science ,placing the mushroom,unk white mushroom ,
+F228,F228.jpg,2023-12-25 10:13:26,2023-12-25,mixed evergreen forest,unknown,mature,science ,examining the specimen,unk white mushroom ,
+F229,F229.jpg,2023-12-29 10:14:24,2023-12-29,residential,unknown,prime,science ,placing the mushroom,Melanoleuca?,
+F230,F230.jpg,2023-12-29 10:15:00,2023-12-29,residential,unknown,prime,art ,examining the specimen,Melanoleuca?,
+F231,F231.jpg,2023-12-29 10:15:02,2023-12-29,residential,unknown,prime,science ,examining the specimen,Melanoleuca?,
+F232,F232.jpg,2023-12-29 10:15:03,2023-12-29,residential,unknown,prime,science ,examining the specimen,Melanoleuca?,
+F233,F233.jpg,2024-01-23 14:50:24,2024-01-23,urban,inedible ,mature,science ,watching change over time,shaggy mane ,Coprinus comatus
+F234,F234.jpg,2024-01-23 14:50:44,2024-01-23,urban,inedible ,mature,science ,placing the mushroom,shaggy mane ,Coprinus comatus
+F235,F235.jpg,2024-01-23 14:51:07,2024-01-23,urban,edible,prime,science ,placing the mushroom,shaggy mane ,Coprinus comatus
+F236,F236.jpg,2024-01-23 14:51:31,2024-01-23,urban,inedible ,mature,science ,watching change over time,shaggy mane ,Coprinus comatus
+F237,F237.jpg,2024-01-23 14:51:55,2024-01-23,urban,edible,prime,science ,watching change over time,shaggy mane ,Coprinus comatus
+F238,F238.jpg,2024-02-10 12:38:49,2024-02-10,oak woodland,inedible ,mature,science ,placing the mushroom,slime mold ,
+F239,F239.jpg,2024-02-10 12:56:49,2024-02-10,oak woodland,unknown,young,science ,placing the mushroom,dry ,
+F240,F240.jpg,2024-02-10 12:58:47,2024-02-10,oak woodland,unknown,young,science ,examining the specimen,dry ,
+F241,F241.jpg,2024-04-22 14:08:44,2024-04-22,residential,toxic,prime,science ,placing the mushroom,dapperling,Leucocoprinus birnbaumii
+F242,F242.jpg,2024-05-05 00:59:45,2024-05-05,residential,toxic,mature ,science ,examining the specimen,dapperling,Leucocoprinus birnbaumii
+F243,F243.jpg,2024-07-13 14:57:14,2024-07-13,urban,medicinal ,mature,science ,placing the mushroom,singapore,Ganoderma brownii
+F244,F244.jpg,2024-09-21 09:21:42,2024-09-21,oak woodland,edible,mature,science ,watching change over time,chicken of the woods,Laetiporus gilbertsonii
+F245,F245.jpg,2024-09-21 09:22:15,2024-09-21,oak woodland,edible,mature,science ,placing the mushroom,chicken of the woods,Laetiporus gilbertsonii
+F246,F246.jpg,2024-12-19 14:29:49,2024-12-19,urban,toxic,mature,science ,watching change over time,deathcap ,Amanita phalloides
+F247,F247.jpg,2024-12-19 14:30:02,2024-12-19,oak woodland,toxic,prime,science ,examining the specimen,deathcap ,Amanita phalloides
+F248,F248.jpg,2025-01-18 08:47:39,2025-01-18,oak woodland,inedible ,prime,science ,watching change over time,bleachy entoloma,Entoloma ferruginans
+F249,F249.jpg,2025-01-18 08:58:48,2025-01-18,oak woodland,toxic,mature,science ,watching change over time,liver bolete ,Suillellus amygdalinus
+F250,F250.jpg,2025-02-20 17:45:45,2025-02-20,kitchen,edible,prime,art,examining the specimen,lions mane ,Hericium erinaceus
+F251,F251.jpg,2025-02-20 17:49:35,2025-02-20,kitchen,edible,prime,science ,examining the specimen,lions mane ,Hericium erinaceus
+F252,F252.jpg,2025-11-14 11:46:10,2025-11-14,urban,edible,mature,science ,watching change over time,chicken of the woods,Laetiporus gilbertsonii
+F253,F253.jpg,2025-11-14 11:46:13,2025-11-14,urban,edible,mature,science ,watching change over time,chicken of the woods,Laetiporus gilbertsonii
+F254,F254.jpg,2025-11-14 11:46:20,2025-11-14,urban,edible,mature,science ,watching change over time,chicken of the woods,Laetiporus gilbertsonii
+F255,F255.jpg,2025-12-27 10:23:55,2025-12-27,urban,unknown,prime,science ,placing the mushroom,unsure - yellow orange ,
+F256,F256.jpg,2025-12-30 12:45:13,2025-12-30,oak woodland,edible,mature,art,examining the specimen,amethyst laccaria ,Laccaria amethysteo-occidentalis
+F257,F257.jpg,2025-12-30 12:45:26,2025-12-30,oak woodland,edible,mature,science ,examining the specimen,amethyst laccaria ,Laccaria amethysteo-occidentalis
+F258,F258.jpg,2025-12-30 12:46:31,2025-12-30,oak woodland,edible,mature,art,watching change over time,amethyst laccaria ,Laccaria amethysteo-occidentalis
+F259,F259.jpg,2025-12-30 12:46:50,2025-12-30,oak woodland,edible,mature,science ,watching change over time,amethyst laccaria ,Laccaria amethysteo-occidentalis
+F260,F260.jpg,2025-12-30 12:47:19,2025-12-30,oak woodland,edible,mature,science ,examining the specimen,amethyst laccaria ,Laccaria amethysteo-occidentalis
+F261,F261.jpg,2025-12-30 12:47:26,2025-12-30,oak woodland,edible,mature,science ,examining the specimen,amethyst laccaria ,Laccaria amethysteo-occidentalis
+F262,F262.jpg,2025-12-30 12:49:22,2025-12-30,oak woodland,edible,mature,science ,examining the specimen,amethyst laccaria ,Laccaria amethysteo-occidentalis
+F263,F263.jpg,2025-12-30 12:50:40,2025-12-30,oak woodland,unknown,prime,science ,examining the specimen,tricholoma,Tricholoma sp.
+F264,F264.jpg,2025-12-30 12:50:50,2025-12-30,oak woodland,unknown,prime,science ,examining the specimen,tricholoma,Tricholoma sp.
+F265,F265.jpg,2025-12-30 12:50:53,2025-12-30,oak woodland,unknown,prime,science ,examining the specimen,tricholoma,Tricholoma sp.
+F266,F266.jpg,2025-12-30 12:51:07,2025-12-30,oak woodland,unknown,prime,science ,watching change over time,tricholoma,Tricholoma sp.
+F267,F267.jpg,2025-12-30 12:51:09,2025-12-30,oak woodland,unknown,prime,science ,examining the specimen,tricholoma,Tricholoma sp.
+F268,F268.jpg,2025-12-30 12:52:32,2025-12-30,oak woodland,edible,prime,science ,placing the mushroom,chanterelle,Cantharellus californicus
+F269,F269.jpg,2025-12-30 12:52:50,2025-12-30,oak woodland,edible,prime,science ,examining the specimen,chanterelle,Cantharellus californicus
+F270,F270.jpg,2025-12-30 12:58:15,2025-12-30,oak woodland,edible,prime,science ,placing the mushroom,chanterelle,Cantharellus californicus
+F271,F271.jpg,2025-12-30 12:58:19,2025-12-30,oak woodland,edible,prime,science ,examining the specimen,chanterelle,Cantharellus californicus
+F272,F272.jpg,2025-12-30 12:59:21,2025-12-30,oak woodland,edible,prime,science ,placing the mushroom,chanterelle,Cantharellus californicus
+F273,F273.jpg,2025-12-30 12:59:40,2025-12-30,oak woodland,edible,prime,art,examining the specimen,chanterelle,Cantharellus californicus
+F274,F274.jpg,2025-12-30 12:59:46,2025-12-30,oak woodland,edible,prime,art,examining the specimen,chanterelle,Cantharellus californicus
+F275,F275.jpg,2025-12-30 13:03:26,2025-12-30,oak woodland,edible,prime,science ,examining the specimen,chanterelle,Cantharellus californicus
+F276,F276.jpg,2025-12-30 13:03:28,2025-12-30,oak woodland,edible,prime,science ,examining the specimen,chanterelle,Cantharellus californicus
+F277,F277.jpg,2025-12-30 13:03:33,2025-12-30,oak woodland,edible,prime,art,examining the specimen,chanterelle,Cantharellus californicus
+F278,F278.jpg,2025-12-30 13:05:07,2025-12-30,oak woodland,edible,young,art ,examining the specimen,chanterelle,Cantharellus californicus
+F279,F279.jpg,2025-12-30 13:05:09,2025-12-30,oak woodland,edible,young,science ,examining the specimen,chanterelle,Cantharellus californicus
+F280,F280.jpg,2025-12-30 13:17:22,2025-12-30,oak woodland,edible,mature,science ,placing the mushroom,amethyst laccaria ,Laccaria amethysteo-occidentalis
+F281,F281.jpg,2026-01-04 12:30:47,2026-01-04,kitchen,edible,prime,science ,examining the specimen,chanterelle,Cantharellus californicus
+F282,F282.jpg,2026-01-14 07:38:01,2026-01-14,residential,inedible ,mature,art ,examining the specimen,earthstar,Geastrum 
+F283,F283.jpg,2026-01-25 18:03:27,2026-01-25,kitchen,edible,prime,art ,examining the specimen,king oyster,Pleurotus eryngii
+F284,F284.jpg,2026-01-31 11:19:07,2026-01-31,fungus fair,edible,prime,science ,examining the specimen,hedgehog,Hydnum repandum
+F285,F285.jpg,2026-01-31 11:24:09,2026-01-31,fungus fair,medicinal ,prime,art ,examining the specimen,artist's conk,Ganoderma applanatum
+F286,F286.jpg,2026-01-31 11:24:12,2026-01-31,fungus fair,medicinal ,prime,science ,examining the specimen,orange rough cap tooth,Hydnellum auranticum
+F287,F287.jpg,2026-01-31 11:25:32,2026-01-31,fungus fair,edible,prime,science ,examining the specimen,Elfin saddles,Helvella compressa
+F288,F288.jpg,2026-02-08 08:02:25,2026-02-08,redwood forest,edible,mature,art ,placing the mushroom,waxy caps,Hygrocybe laetissima
+F289,F289.jpg,2026-02-08 08:02:30,2026-02-08,redwood forest,edible,mature,science ,placing the mushroom,waxy caps,Hygrocybe laetissima
+F290,F290.jpg,2026-02-08 08:33:19,2026-02-08,redwood forest,edible,prime,science ,examining the specimen,deceiver??,Laccaria laccata
+F291,F291.jpg,2026-02-08 08:33:24,2026-02-08,redwood forest,edible,prime,science ,examining the specimen,deceiver??,Laccaria laccata
+F292,F292.jpg,2026-02-08 09:26:00,2026-02-08,redwood forest,edible,young,art ,examining the specimen,deceiver??,Laccaria laccata
+F293,F293.jpg,2026-02-08 09:26:04,2026-02-08,redwood forest,edible,young,science ,examining the specimen,deceiver??,Laccaria laccata
+F294,F294.jpg,2026-02-08 09:26:35,2026-02-08,redwood forest,edible,young,science ,placing the mushroom,waxy caps,Hygrocybe flavescens
+F295,F295.jpg,2026-02-08 09:38:45,2026-02-08,redwood forest,edible,young,science ,placing the mushroom,waxy caps,Hygrocybe flavescens
+F296,F296.jpg,2026-02-08 09:40:06,2026-02-08,redwood forest,edible,young,art ,examining the specimen,waxy caps,Hygrocybe flavescens
+F297,F297.jpg,2026-02-08 09:40:09,2026-02-08,redwood forest,edible,young,science ,examining the specimen,waxy caps,Hygrocybe flavescens
+F298,F298.jpg,2026-02-08 09:43:03,2026-02-08,redwood forest,unknown,prime,science ,examining the specimen,cyanula,Cyanula sp.
+F299,F299.jpg,2026-08-02 10:11:43,2026-08-02,kitchen,edible,prime,art ,examining the specimen,pink oyster,Pleurotus djamor
+F300,F300.jpg,2026-10-12 13:09:23,2026-10-12,campus,inedible ,young,science ,placing the mushroom,dyeball,Pisolithus arhizus
+F301,F301.png,,2020-01-11,redwood forest,edible ,young,art ,examining the specimen,jelly cat's tongue,Pseudohydnum gelatinosum
+F302,F302.png,,2020-01-11,redwood forest,edible ,young,art ,placing the mushroom,jelly cat's tongue,Pseudohydnum gelatinosum
+F303,F303.png,,2020-01-11,redwood forest,edible ,young,art ,examining the specimen,springtime amanita,Amanita velosa
+F304,F304.png,,2020-01-11,redwood forest,edible ,young,art ,examining the specimen,springtime amanita,Amanita velosa
+F305,F305.png,,2020-01-11,redwood forest,edible ,young,science ,examining the specimen,springtime amanita,Amanita velosa
+F306,F306.png,,2020-01-11,redwood forest,edible ,young,art ,examining the specimen,springtime amanita,Amanita velosa
+F307,F307.png,,2019-10-22,oak woodland,edible ,mature,science ,examining the specimen,chicken of the woods,Laetiporus gilbertsonii
+F308,F308.png,,2019-10-22,oak woodland,edible ,mature,science ,placing the mushroom,chicken of the woods,Laetiporus gilbertsonii
+F309,F309.png,,2019-10-22,oak woodland,edible ,mature,science ,placing the mushroom,chicken of the woods,Laetiporus gilbertsonii
+F310,F310.png,,2018-05-18,mixed evergreen forest ,unknown,young,art ,examining the specimen,black footed polypore ,Picipes badius
+F311,F311.png,,2018-05-18,mixed evergreen forest ,unknown,young,science ,examining the specimen,black footed polypore ,Picipes badius
+F312,F312.png,,2018-05-18,mixed evergreen forest ,unknown,mature,science ,examining the specimen,black footed polypore ,Picipes badius
+F313,F313.png,,2018-03-18,campus,toxic,mature,science ,examining the specimen,stinkhorn,Clathrus ruber
+F314,F314.png,,2018-03-18,campus,toxic,mature,art ,examining the specimen,stinkhorn,Clathrus ruber
+F315,F315.png,,2018-03-18,campus,toxic,mature,science ,examining the specimen,stinkhorn,Clathrus archeri
+F316,F316.png,,2018-03-18,campus,toxic,mature,science ,examining the specimen,stinkhorn,Clathrus archeri
+F317,F317.png,,2018-03-25,campus,toxic,mature,science ,watching change over time,Psathyrella,Psathyrella
+F318,F318.png,,2018-03-25,campus,toxic,mature,science ,watching change over time,Psathyrella,Psathyrella
+F319,F319.png,,2018-03-25,campus,toxic,mature,art ,watching change over time,Psathyrella,Psathyrella
+F320,F320.png,,2018-02-01,campus,unknown,young,art ,examining the specimen,tiny,
+F321,F321.png,,2018-01-31,urban,medicinal ,young,art ,examining the specimen,schizophyllum,Schizophyllum commune
+F322,F322.png,,2018-01-31,urban,toxic,prime,art ,placing the mushroom,sulfur tuft,hypholoma fasciculare 
+F323,F323.png,,2018-12-20,mixed evergreen forest ,unknown,prime,art ,examining the specimen,tiny,
+F324,F324.png,,2018-12-20,redwood forest,edible,mature,science ,placing the mushroom,suillus and gomphidius,suillus and gomphidius
+F325,F325.png,,2019-06-21,mixed evergreen forest ,medicinal ,mature,science ,watching change over time,ganoderma ,Ganoderma brownii
+F326,F326.png,,2019-06-21,mixed evergreen forest ,medicinal ,mature,science ,examining the specimen,ganoderma ,Ganoderma brownii

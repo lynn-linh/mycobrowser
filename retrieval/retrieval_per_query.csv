@@ -1,0 +1,73 @@
+system,qid,query,type,P@5,P@10,MRR,AP,nDCG@10,n_relevant
+BM25 (captions),q01,mushroom growing on a log,visual,0.6,0.8,1.0,0.6689619331135113,0.7951657524814091,13
+BM25 (captions),q02,bracket fungus on a tree trunk,visual,0.6,0.6,1.0,0.5825172532781228,0.6754160255557637,12
+BM25 (captions),q03,hand holding a mushroom,visual,1.0,1.0,1.0,0.7019725185595311,1.0,27
+BM25 (captions),q04,bright orange mushroom,visual,1.0,0.5,1.0,0.48676892053466964,0.6489315753318465,12
+BM25 (captions),q05,purple mushroom,visual,0.4,0.5,1.0,0.3459401838247022,0.5582604437617528,15
+BM25 (captions),q06,close up of mushroom gills,visual,0.4,0.2,1.0,0.2293998141503576,0.3589542101716347,12
+BM25 (captions),q07,young mushroom button,facet,0.2,0.6,0.5,0.25214865348507554,0.4899308685417079,16
+BM25 (captions),q08,mushrooms cooked in a kitchen,facet,0.0,0.1,0.125,0.07051371674857271,0.09546043308946735,6
+BM25 (captions),q09,mushrooms in a redwood forest,facet,0.8,0.5,1.0,0.33324552030248017,0.5795003533950692,16
+BM25 (captions),q10,old decaying mushroom,facet,0.6,0.5,1.0,0.3222749496590211,0.5580759111248785,17
+BM25 (captions),q11,mushrooms on a lawn,facet,0.4,0.4,1.0,0.257029263350416,0.4472539411173282,13
+BM25 (captions),q12,chicken of the woods,known-item,0.0,0.0,0.0125,0.007465706116349813,0.0,14
+BM25 (captions),q13,shaggy mane,known-item,0.0,0.0,0.0,0.0,0.0,14
+BM25 (captions),q14,chanterelle,known-item,0.0,0.0,0.0,0.0,0.0,14
+BM25 (captions),q15,blewit,known-item,0.0,0.0,0.0,0.0,0.0,11
+BM25 (captions),q16,death cap,known-item,0.0,0.0,0.0,0.0,0.0,5
+BM25 (captions),q17,honey mushroom,known-item,0.0,0.0,0.014925373134328358,0.006743604726352426,0.0,8
+BM25 (captions),q18,puffball,known-item,0.0,0.0,0.0,0.0,0.0,2
+BM25 (+notes),q01,mushroom growing on a log,visual,0.6,0.8,1.0,0.6823825551514339,0.7951657524814091,13
+BM25 (+notes),q02,bracket fungus on a tree trunk,visual,0.6,0.5,1.0,0.4666034652687465,0.5428183923453893,12
+BM25 (+notes),q03,hand holding a mushroom,visual,1.0,1.0,1.0,0.7990259434411157,1.0,27
+BM25 (+notes),q04,bright orange mushroom,visual,0.8,0.7,1.0,0.5894800763560413,0.7818048722226499,12
+BM25 (+notes),q05,purple mushroom,visual,0.6,0.3,1.0,0.33132416528229247,0.4690000933206748,15
+BM25 (+notes),q06,close up of mushroom gills,visual,0.4,0.2,0.5,0.14600943920486234,0.23365080824310533,12
+BM25 (+notes),q07,young mushroom button,facet,0.4,0.3,0.5,0.26484115244612283,0.29727159644205703,16
+BM25 (+notes),q08,mushrooms cooked in a kitchen,facet,0.0,0.1,0.1111111111111111,0.07164368828561746,0.09109240322345807,6
+BM25 (+notes),q09,mushrooms in a redwood forest,facet,0.8,0.8,1.0,0.5469557884659073,0.7948833326720564,16
+BM25 (+notes),q10,old decaying mushroom,facet,0.4,0.5,1.0,0.38486092639113845,0.5391870169376466,17
+BM25 (+notes),q11,mushrooms on a lawn,facet,0.4,0.3,1.0,0.26557275708307365,0.38363315291837646,13
+BM25 (+notes),q12,chicken of the woods,known-item,1.0,1.0,1.0,0.9300230750316809,1.0,14
+BM25 (+notes),q13,shaggy mane,known-item,1.0,1.0,1.0,1.0,1.0,14
+BM25 (+notes),q14,chanterelle,known-item,1.0,1.0,1.0,0.9285714285714286,1.0,14
+BM25 (+notes),q15,blewit,known-item,1.0,1.0,1.0,0.986013986013986,1.0,11
+BM25 (+notes),q16,death cap,known-item,0.0,0.0,0.0,0.0,0.0,5
+BM25 (+notes),q17,honey mushroom,known-item,0.8,0.8,1.0,0.8338789682539682,0.9165542635924872,8
+BM25 (+notes),q18,puffball,known-item,0.0,0.0,0.0,0.0,0.0,2
+Dense (SigLIP2),q01,mushroom growing on a log,visual,1.0,1.0,1.0,0.9133146056222979,1.0,13
+Dense (SigLIP2),q02,bracket fungus on a tree trunk,visual,1.0,1.0,1.0,0.915,1.0,12
+Dense (SigLIP2),q03,hand holding a mushroom,visual,1.0,1.0,1.0,0.6653216033400776,1.0,27
+Dense (SigLIP2),q04,bright orange mushroom,visual,1.0,0.9,1.0,0.850194145758662,0.9363792118010481,12
+Dense (SigLIP2),q05,purple mushroom,visual,1.0,1.0,1.0,0.9185144679881522,1.0,15
+Dense (SigLIP2),q06,close up of mushroom gills,visual,0.8,0.9,1.0,0.7183416724177593,0.8899541168509599,12
+Dense (SigLIP2),q07,young mushroom button,facet,0.8,0.7,0.5,0.42124228342571174,0.6352557412688554,16
+Dense (SigLIP2),q08,mushrooms cooked in a kitchen,facet,0.6,0.5,1.0,0.7384259259259259,0.8313773227400804,6
+Dense (SigLIP2),q09,mushrooms in a redwood forest,facet,0.8,0.8,1.0,0.6300246748656275,0.8454256604216017,16
+Dense (SigLIP2),q10,old decaying mushroom,facet,0.8,0.8,0.5,0.5292377346355899,0.7015099647232445,17
+Dense (SigLIP2),q11,mushrooms on a lawn,facet,0.8,0.8,1.0,0.6893347717146343,0.8414929602590189,13
+Dense (SigLIP2),q12,chicken of the woods,known-item,0.8,0.7,1.0,0.6943191311612364,0.7241528458281337,14
+Dense (SigLIP2),q13,shaggy mane,known-item,1.0,0.7,1.0,0.6179885885661951,0.7967610662472991,14
+Dense (SigLIP2),q14,chanterelle,known-item,1.0,0.8,1.0,0.763566887042497,0.8603818544462508,14
+Dense (SigLIP2),q15,blewit,known-item,0.6,0.4,1.0,0.5060737242555425,0.4789015552876929,11
+Dense (SigLIP2),q16,death cap,known-item,0.4,0.5,0.3333333333333333,0.4212698412698413,0.6139752628612906,5
+Dense (SigLIP2),q17,honey mushroom,known-item,0.4,0.3,1.0,0.3911939775910364,0.4968460141484392,8
+Dense (SigLIP2),q18,puffball,known-item,0.4,0.2,0.3333333333333333,0.41666666666666663,0.5706417189553201,2
+Hybrid (RRF),q01,mushroom growing on a log,visual,1.0,0.8,1.0,0.8614284837969048,0.8553475075669356,13
+Hybrid (RRF),q02,bracket fungus on a tree trunk,visual,1.0,0.8,1.0,0.8689678649237472,0.8630152897016882,12
+Hybrid (RRF),q03,hand holding a mushroom,visual,1.0,1.0,1.0,0.8641311117188992,1.0,27
+Hybrid (RRF),q04,bright orange mushroom,visual,1.0,0.8,1.0,0.7736150015561779,0.8572048559638626,12
+Hybrid (RRF),q05,purple mushroom,visual,1.0,0.8,1.0,0.777046530555171,0.8603818544462508,15
+Hybrid (RRF),q06,close up of mushroom gills,visual,0.6,0.8,1.0,0.6559510004718732,0.7663491917568945,12
+Hybrid (RRF),q07,young mushroom button,facet,0.6,0.7,0.5,0.47535946178565797,0.6163668470816235,16
+Hybrid (RRF),q08,mushrooms cooked in a kitchen,facet,0.4,0.3,1.0,0.5103174603174603,0.6013124342022591,6
+Hybrid (RRF),q09,mushrooms in a redwood forest,facet,0.8,0.8,1.0,0.7095845833658767,0.8364586133797036,16
+Hybrid (RRF),q10,old decaying mushroom,facet,1.0,0.8,1.0,0.7083190001146659,0.8669479898642709,17
+Hybrid (RRF),q11,mushrooms on a lawn,facet,0.8,0.7,1.0,0.5997322433722355,0.716485063693381,13
+Hybrid (RRF),q12,chicken of the woods,known-item,1.0,1.0,1.0,0.9841269841269842,1.0,14
+Hybrid (RRF),q13,shaggy mane,known-item,1.0,1.0,1.0,0.9901360544217688,1.0,14
+Hybrid (RRF),q14,chanterelle,known-item,1.0,1.0,1.0,1.0,1.0,14
+Hybrid (RRF),q15,blewit,known-item,1.0,1.0,1.0,1.0,1.0,11
+Hybrid (RRF),q16,death cap,known-item,0.0,0.0,0.0625,0.1445641194554238,0.0,5
+Hybrid (RRF),q17,honey mushroom,known-item,0.8,0.6,1.0,0.7974587912087912,0.7973123008848118,8
+Hybrid (RRF),q18,puffball,known-item,0.4,0.2,0.3333333333333333,0.41666666666666663,0.5706417189553201,2

@@ -4,14 +4,15 @@ Run from the Final Project folder, in an environment with torch, transformers,
 scikit-learn and sentencepiece (the web app itself doesn't need any of them):
     python3 browser/build_retrieval.py
 
-Reproduces Parts A-C of info202_final_clustering_dense_retrieval.ipynb on this
+Reproduces Parts A-C of notebooks/info202_final_clustering_dense_retrieval.ipynb on this
 machine (same model, prompt, normalization and k-means settings) and writes:
     browser/dense_scores.tsv     cosine similarity of every photo to each
                                  query in queries.tsv (one column per qid)
     browser/queries.tsv          the query set (qid, query, type)
     browser/visual_clusters.tsv  each photo's k-means cluster (k=8)
 It then checks the results against the notebook's saved outputs
-(kmeans_cluster_summary.csv cluster sizes, retrieval_overall.csv with qrels.csv).
+(outputs/kmeans_cluster_summary.csv cluster sizes, retrieval/retrieval_overall.csv
+with retrieval/qrels.csv).
 """
 import math
 import os
@@ -34,7 +35,7 @@ QUERY_PROMPT = "a photo of {}"
 
 df = pd.read_csv(os.path.join(HERE, "browser.tsv"), sep="\t", dtype=str).fillna("")
 df["photo_id"] = df["image"].str.replace(r"\.\w+$", "", regex=True)
-queries = pd.read_csv(os.path.join(ROOT, "queries.tsv"), sep="\t", dtype=str)
+queries = pd.read_csv(os.path.join(ROOT, "retrieval", "queries.tsv"), sep="\t", dtype=str)
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 model = AutoModel.from_pretrained(MODEL_NAME).to(device).eval()
@@ -64,7 +65,7 @@ def embed_texts(texts):
     return torch.nn.functional.normalize(f, dim=-1).cpu().numpy()
 
 
-cache = os.path.join(ROOT, f"siglip2_all_{len(df)}.npy")
+cache = os.path.join(ROOT, "outputs", f"siglip2_all_{len(df)}.npy")
 if os.path.exists(cache):
     E = np.load(cache)
 else:
@@ -77,7 +78,7 @@ km = KMeans(n_clusters=K, n_init=50, random_state=RANDOM_STATE).fit(E)
 df["cluster"] = km.labels_
 df[["image", "cluster"]].to_csv(os.path.join(HERE, "visual_clusters.tsv"), sep="\t", index=False)
 sizes = df.cluster.value_counts().sort_index().tolist()
-summary = os.path.join(ROOT, "kmeans_cluster_summary.csv")
+summary = os.path.join(ROOT, "outputs", "kmeans_cluster_summary.csv")
 if os.path.exists(summary):
     want = pd.read_csv(summary)["n"].tolist()
     print("cluster sizes", sizes, "notebook", want, "MATCH" if sizes == want else "DIFFERENT")
@@ -93,7 +94,7 @@ queries.to_csv(os.path.join(HERE, "queries.tsv"), sep="\t", index=False)
 print("wrote dense_scores.tsv, queries.tsv, visual_clusters.tsv")
 
 # ---- check against the notebook's evaluation
-qrels_file = os.path.join(ROOT, "qrels.csv")
+qrels_file = os.path.join(ROOT, "retrieval", "qrels.csv")
 if os.path.exists(qrels_file):
     TOKEN_RE = re.compile(r"[a-z0-9]+(?:'[a-z]+)?")
     tok = lambda t: TOKEN_RE.findall(str(t).lower())
@@ -143,6 +144,6 @@ if os.path.exists(qrels_file):
         rc, rn, rd = rank(bm25(df.caption, q.query), True), rank(bm25(notes, q.query), True), rank(DENSE[qi])
         for name, r in zip(res, [rc, rn, rd, rrf(rn, rd)]):
             res[name].append(ap(r, REL[q.qid]))
-    want = pd.read_csv(os.path.join(ROOT, "retrieval_overall.csv")).set_index("system")["MAP"]
+    want = pd.read_csv(os.path.join(ROOT, "retrieval", "retrieval_overall.csv")).set_index("system")["MAP"]
     for name, v in res.items():
         print(f"MAP {name:18s} here {np.nanmean(v):.4f}   notebook {want.get(name, float('nan')):.4f}")

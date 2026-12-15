@@ -1,0 +1,19 @@
+qid	query	type
+q01	mushroom growing on a log	visual
+q02	bracket fungus on a tree trunk	visual
+q03	hand holding a mushroom	visual
+q04	bright orange mushroom	visual
+q05	purple mushroom	visual
+q06	close up of mushroom gills	visual
+q07	young mushroom button	facet
+q08	mushrooms cooked in a kitchen	facet
+q09	mushrooms in a redwood forest	facet
+q10	old decaying mushroom	facet
+q11	mushrooms on a lawn	facet
+q12	chicken of the woods	known-item
+q13	shaggy mane	known-item
+q14	chanterelle	known-item
+q15	blewit	known-item
+q16	death cap	known-item
+q17	honey mushroom	known-item
+q18	puffball	known-item

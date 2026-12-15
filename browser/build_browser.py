@@ -1,7 +1,7 @@
 """Build browser.tsv and tags_hierarchy.tsv for the faceted browser.
 
 Run from the Final Project folder:  python3 browser/build_browser.py
-Re-run any time hand_labels.xlsx changes. Later, model predictions and
+Re-run any time data/hand_labels.xlsx changes. Later, model predictions and
 clusters can be added as extra `facet:` columns (see EXTRA_FACETS).
 """
 import csv, os
@@ -51,14 +51,14 @@ def clean(v):
     return v[:1].upper() + v[1:] if v else ""
 
 # hand labels
-ws = openpyxl.load_workbook(os.path.join(ROOT, "hand_labels.xlsx"), data_only=True).active
+ws = openpyxl.load_workbook(os.path.join(ROOT, "data", "hand_labels.xlsx"), data_only=True).active
 rows = list(ws.iter_rows(values_only=True))
 hdr = [str(h).strip().lower() if h else "" for h in rows[0]]
 labels = [dict(zip(hdr, r)) for r in rows[1:] if r[0]]
 
 # captions + source type
-caps = {r["filename"]: r["text"] for r in csv.DictReader(open(os.path.join(ROOT, "captions_final.tsv")), delimiter="\t")}
-items = {r["photo_id"]: r for r in csv.DictReader(open(os.path.join(ROOT, "items.csv")))}
+caps = {r["filename"]: r["text"] for r in csv.DictReader(open(os.path.join(ROOT, "data", "captions_final.tsv")), delimiter="\t")}
+items = {r["photo_id"]: r for r in csv.DictReader(open(os.path.join(ROOT, "data", "items.csv")))}
 images = set(os.listdir(os.path.join(ROOT, "images")))
 
 out_cols = (["image", "title"] + [f"facet: {v}" for v in FACETS.values()]

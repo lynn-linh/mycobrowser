@@ -1,11 +1,18 @@
-# Publish only what the web app needs; everything else in this folder stays local.
+# Publish the web app and the final-project submission; everything else in this folder stays local.
 /*
 !/.gitignore
 !/README.md
 !/.streamlit/
+!/.devcontainer/
 !/browser/
 !/images/
+!/data/
+!/notebooks/
+!/outputs/
+!/retrieval/
+!/report/
 
 .DS_Store
+~$*
 __pycache__/
 *.pyc
