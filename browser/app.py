@@ -963,8 +963,6 @@ with st.container(width="content", key="controls"):
 if chosen != KEYWORD:
     # Example queries: the 18 judged in the final notebook, grouped by type.
     with st.container(key="examples"):
-        st.caption(f"{chosen} search runs on these example queries (the ones I judged for the "
-                   "write-up). Anything else is searched by keyword.")
         for t, label in QUERY_TYPES:
             rows = QUERIES[(QUERIES.type == t) & QUERIES.qid.isin(QUERY_IDS.values())]
             if rows.empty:
