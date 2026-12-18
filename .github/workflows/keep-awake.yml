@@ -1,0 +1,54 @@
+# Keep the Streamlit app awake.
+# Streamlit Community Cloud puts apps to sleep after 12 hours without visitors, and a plain
+# HTTP ping doesn't count as a visit. So every 10 hours this opens the app in a real
+# (headless) browser and, if it's asleep, clicks the "get this app back up" button.
+#
+# Note: GitHub pauses scheduled workflows in a repo with no activity for 60 days.
+# If that happens, re-enable it from the Actions tab.
+
+name: Keep app awake
+
+on:
+  schedule:
+    - cron: "0 */10 * * *"   # 00:00, 10:00 and 20:00 UTC (never more than 10 hours apart)
+  workflow_dispatch:          # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: read
+
+jobs:
+  visit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install a headless browser
+        run: |
+          pip install playwright==1.49.1
+          python -m playwright install --with-deps chromium
+
+      - name: Visit the app (and wake it if asleep)
+        env:
+          APP_URL: https://mycobrowser.streamlit.app/
+        shell: python
+        run: |
+          import os, re
+          from playwright.sync_api import sync_playwright
+
+          url = os.environ["APP_URL"]
+          with sync_playwright() as p:
+              page = p.chromium.launch().new_page()
+              page.goto(url, wait_until="domcontentloaded", timeout=60_000)
+              page.wait_for_timeout(8_000)
+              wake = page.get_by_role("button", name=re.compile("get this app back up", re.I))
+              if wake.count():
+                  print("App was asleep: waking it up")
+                  wake.first.click()
+                  page.wait_for_timeout(90_000)   # give it time to boot
+                  print("Still showing the sleep page" if wake.count() else "Woke up")
+              else:
+                  print("App is awake")
+              page.wait_for_timeout(5_000)
